@@ -226,7 +226,7 @@ LEAD = {
              "the first minute of Monday \u2014 to tell President Isaac Herzog "
              "he has a coalition, or ask for two more weeks. At midday on "
              "Sunday he was still short of the 61 Knesset seats a majority "
-             "needs, after 28 days of talks since the 27 October election."),
+             "needs, after a month of talks since the 27 October election."),
     "source": "Sources: AP · Reuters, 6 Dec 2026 \u2014 deadline 00:00 Mon 7 Dec, Israel time",
 }
 
@@ -268,7 +268,7 @@ WEEKEND = [
      "dead at 1:17 p.m.",
      "US Army · CNN \u2014 5 Dec 2026"),
     ("drum", "Barrow closes on a third term",
-     "Barrow led with half the vote as the Gambia count passed "
+     "Barrow led with half the vote as the Gambia count neared "
      "two-thirds; no winner yet.",
      "IEC · Alkamba Times \u2014 6 Dec 2026"),
     ("pin", "Israel says Gaza strike killed Hamas chief",
@@ -286,7 +286,7 @@ WEEKEND = [
     ("radar", "MI6 chief: Russia has lost 600,000 troops",
      "MI6 chief Metreweli told the Doha Forum Russia has lost 600,000+ "
      "troops in Ukraine.",
-     "Doha Forum \u2014 5\u20136 Dec 2026"),
+     "Doha Forum \u2014 5 Dec 2026"),
 ]
 
 
